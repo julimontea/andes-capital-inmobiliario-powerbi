@@ -41,5 +41,14 @@ Una inmobiliaria con operación en varias ciudades necesitaba un **dashboard eje
 | `datos/` | Tablas fuente: `hecho_ventas_propiedades`, `dim_clientes`, `dim_propiedades` |
 
 ## Vista del dashboard
-<!-- Agregar capturas: imagenes/overview.png, imagenes/comercial.png, imagenes/cohortes.png -->
-_Capturas en preparación._
+**Overview ejecutivo:** KPIs, tendencia mensual, ingresos por ciudad y comparativo YoY por mes, con filtro de año.
+
+![Overview ejecutivo](imagenes/overview.png)
+
+**Análisis comercial:** ingreso por tipo de propiedad, canal y segmento, y tabla con formato condicional tipo semáforo.
+
+![Análisis comercial](imagenes/comercial.png)
+
+**Análisis de cohortes:** primera compra vs. recompra y matriz de ventas por mes de cohorte y mes de venta.
+
+![Análisis de cohortes](imagenes/cohortes.png)
